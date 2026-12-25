@@ -57,6 +57,22 @@ export const GUIDE_SERIES: GuideSeries[] = [
     ],
   },
   {
+    slug: 'witcher-3',
+    title: 'The Witcher 3',
+    subtitle: 'Wild Hunt Remastered: guías en español, sin perderte nada.',
+    icon: '🐺',
+    games: [
+      {
+        slug: 'orden-de-misiones',
+        title: 'Orden de misiones',
+        sub: 'Qué cadena hacer antes y dónde empieza',
+        icon: '🗺️',
+        kind: 'iframe',
+        src: '/guides/witcher-3/orden-de-misiones.html',
+      },
+    ],
+  },
+  {
     slug: 'genshin-impact',
     title: 'Genshin Impact',
     subtitle: 'Importa tu cuenta por UID y compara con el meta actual.',

@@ -134,8 +134,8 @@ const translations = {
         },
         'kingdom-hearts-guide': {
           title: 'Video Game Guides',
-          description: 'Landing page of interactive Spanish-language guides by series: Kingdom Hearts (command melding and Dream Eaters) and Genshin Impact, where you import your account by UID and an AI suggests teams and who to pull.',
-          longDescription: 'Landing with series/game navigation (Guides / Kingdom Hearts / Dream Drop Distance). The Genshin Impact guide imports your showcase by UID (Enka.Network), compares your characters with the current patch meta, estimates the % improvement of each team and each possible pull, and has a Gemini chat that explains the results. Kingdom Hearts covers Birth by Sleep Final Mix command/ability melding and Dream Drop Distance Dream Eater (Spirit) creation, with names checked against Spanish-language sources (khworld.org, Kingdom Hearts Wiki) and recipe tables filterable by name or ingredient.'
+          description: 'Landing page of interactive Spanish-language guides by series: Kingdom Hearts (command melding and Dream Eaters), The Witcher 3 (quest order) and Genshin Impact, where you import your account by UID and an AI suggests teams and who to pull.',
+          longDescription: 'Landing with series/game navigation (Guides / Kingdom Hearts / Dream Drop Distance). The Genshin Impact guide imports your showcase by UID (Enka.Network), compares your characters with the current patch meta, estimates the % improvement of each team and each possible pull, and has a Gemini chat that explains the results. Kingdom Hearts covers Birth by Sleep Final Mix command/ability melding and Dream Drop Distance Dream Eater (Spirit) creation, with names checked against Spanish-language sources (khworld.org, Kingdom Hearts Wiki) and recipe tables filterable by name or ingredient. The Witcher 3 Remastered orders the questlines, where they start and which ones can be missed.'
         }
       } as Record<string, ProjectTranslation>
     },
@@ -302,8 +302,8 @@ const translations = {
         },
         'kingdom-hearts-guide': {
           title: 'Guías de videojuegos',
-          description: 'Landing de guías interactivas en español, por serie: Kingdom Hearts (fusión de comandos y Lucientes) y Genshin Impact, donde importas tu cuenta por UID y una IA sugiere equipos y a quién sacar.',
-          longDescription: 'Landing con navegación por serie y juego (Guías / Kingdom Hearts / Dream Drop Distance). La guía de Genshin Impact importa la vitrina por UID (Enka.Network), compara tus personajes con el meta del parche, estima el % de mejora de cada equipo y de cada posible pull, y tiene un chat con Gemini que explica los resultados. Kingdom Hearts incluye la fusión de comandos y habilidades de Birth by Sleep Final Mix y la creación de Lucientes (Dream Eaters) de Dream Drop Distance, con nombres verificados contra fuentes en español (khworld.org, Kingdom Hearts Wiki) y tablas filtrables por nombre o ingrediente.'
+          description: 'Landing de guías interactivas en español, por serie: Kingdom Hearts (fusión de comandos y Lucientes), The Witcher 3 (orden de misiones) y Genshin Impact, donde importas tu cuenta por UID y una IA sugiere equipos y a quién sacar.',
+          longDescription: 'Landing con navegación por serie y juego (Guías / Kingdom Hearts / Dream Drop Distance). La guía de Genshin Impact importa la vitrina por UID (Enka.Network), compara tus personajes con el meta del parche, estima el % de mejora de cada equipo y de cada posible pull, y tiene un chat con Gemini que explica los resultados. Kingdom Hearts incluye la fusión de comandos y habilidades de Birth by Sleep Final Mix y la creación de Lucientes (Dream Eaters) de Dream Drop Distance, con nombres verificados contra fuentes en español (khworld.org, Kingdom Hearts Wiki) y tablas filtrables por nombre o ingrediente. The Witcher 3 Remastered ordena las cadenas de misiones, dónde empiezan y cuáles se pueden perder.'
         }
       } as Record<string, ProjectTranslation>
     },
